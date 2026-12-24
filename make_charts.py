@@ -6,7 +6,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from scipy.integrate import solve_ivp
 
-OUT_DIR = r"C:\Users\inbox\.gemini\antigravity\brain\347b71d3-3f22-4d53-8359-ea347678f39b"
+OUT_DIR = "."  # charts are written next to the script
 R_GAS = 8.314
 
 # Data
@@ -115,5 +115,5 @@ ax.set_title("3. Solvent Loop Reduction (2 t/h PCTM)", fontsize=11, fontweight="
 ax.grid(True, axis="y", alpha=0.6)
 ax.legend(fontsize=7.8, loc="upper right", facecolor="#0f172a", edgecolor="#334155")
 
-fig.savefig(f"{OUT_DIR}\\audit_diagnostics.png", dpi=160)
+fig.savefig(f"{OUT_DIR}/audit_diagnostics.png", dpi=160)
 print("Saved audit_diagnostics.png")
